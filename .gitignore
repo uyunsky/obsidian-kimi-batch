@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+*.log
+coverage/
+.idea/
+.vscode/
+.obsidian/
+data.json
+main.js
+main.js.map
+*.zip
+release/
+.env
+.env.*
+!.env.example

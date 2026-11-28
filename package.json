@@ -1,0 +1,44 @@
+{
+  "name": "obsidian-kimi-batch",
+  "version": "0.1.0",
+  "description": "Submit Obsidian notes to the Kimi Batch API and automatically fill results.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "check": "npm test && npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "obsidian",
+    "kimi",
+    "batch",
+    "moonshot"
+  ],
+  "author": "uyunsky",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uyunsky/obsidian-kimi-batch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uyunsky/obsidian-kimi-batch/issues"
+  },
+  "homepage": "https://github.com/uyunsky/obsidian-kimi-batch#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ignore": "^7.0.5",
+    "minimatch": "^11.0.9"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "builtin-modules": "^5.0.0",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.10.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}

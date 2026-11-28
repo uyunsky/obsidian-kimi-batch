@@ -1,0 +1,654 @@
+.kimi-batch-status-bar {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.kimi-batch-view {
+  padding: 10px 10px 14px;
+}
+
+.kimi-batch-view-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.kimi-batch-view-header h4 {
+  margin: 0;
+}
+
+.kimi-batch-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.kimi-batch-view h5 {
+  margin: 16px 0 8px;
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-semibold);
+  color: var(--text-muted);
+}
+
+.kimi-batch-section-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.kimi-batch-section-header h5 {
+  margin-right: auto;
+}
+
+.kimi-batch-count {
+  min-width: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--background-modifier-hover);
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  text-align: center;
+}
+
+.kimi-batch-current-card {
+  padding: 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+}
+
+.kimi-batch-card-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kimi-batch-card-title {
+  min-width: 0;
+  overflow: hidden;
+  font-weight: var(--font-semibold);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kimi-batch-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-status {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 4px;
+  min-height: 20px;
+  padding: 1px 7px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: var(--font-ui-smaller);
+  font-weight: var(--font-medium);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.kimi-batch-status-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.kimi-batch-status-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.kimi-batch-status-neutral {
+  border-color: var(--background-modifier-border);
+  background: var(--background-modifier-hover);
+  color: var(--text-muted);
+}
+
+.kimi-batch-status-info {
+  border-color: rgba(var(--color-blue-rgb), 0.28);
+  background: rgba(var(--color-blue-rgb), 0.12);
+  color: var(--color-blue);
+}
+
+.kimi-batch-status-warning {
+  border-color: rgba(var(--color-orange-rgb), 0.3);
+  background: rgba(var(--color-orange-rgb), 0.12);
+  color: var(--color-orange);
+}
+
+.kimi-batch-status-success {
+  border-color: rgba(var(--color-green-rgb), 0.3);
+  background: rgba(var(--color-green-rgb), 0.12);
+  color: var(--color-green);
+}
+
+.kimi-batch-status-danger {
+  border-color: rgba(var(--color-red-rgb), 0.3);
+  background: rgba(var(--color-red-rgb), 0.12);
+  color: var(--color-red);
+}
+
+.kimi-batch-stage {
+  display: flex;
+  gap: 4px;
+  margin: 12px 0 10px;
+}
+
+.kimi-batch-stage-segment {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+  white-space: nowrap;
+}
+
+.kimi-batch-stage-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border: 1px solid var(--text-faint);
+  border-radius: 50%;
+}
+
+.kimi-batch-stage-dot.is-current {
+  border-color: var(--interactive-accent);
+  background: var(--interactive-accent);
+  box-shadow: 0 0 0 2px rgba(var(--interactive-accent-rgb), 0.16);
+}
+
+.kimi-batch-stage-dot.is-complete {
+  border-color: var(--color-green);
+  background: var(--color-green);
+}
+
+.kimi-batch-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-detail-label {
+  flex: 0 0 68px;
+  color: var(--text-faint);
+}
+
+.kimi-batch-detail-value {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kimi-batch-inline-button,
+.kimi-batch-quick-action {
+  padding: 1px 6px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  box-shadow: none;
+}
+
+.kimi-batch-inline-button:hover,
+.kimi-batch-quick-action:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.kimi-batch-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.kimi-batch-card-actions button {
+  flex: 1 1 0;
+}
+
+.kimi-batch-empty-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 12px;
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: var(--radius-m);
+}
+
+.kimi-batch-muted {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-empty-inline {
+  padding: 10px 0;
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-primary);
+}
+
+.kimi-batch-task-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.kimi-batch-task-row:hover {
+  background: var(--background-modifier-hover);
+}
+
+.kimi-batch-task-body {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.kimi-batch-task-title {
+  overflow: hidden;
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-medium);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kimi-batch-task-meta {
+  margin-top: 2px;
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-completed {
+  margin-top: 12px;
+}
+
+.kimi-batch-completed summary {
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.kimi-batch-completed .kimi-batch-task-list {
+  margin-top: 8px;
+}
+
+.kimi-batch-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-api-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.kimi-batch-api-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--text-faint);
+}
+
+.kimi-batch-api-dot.is-environment,
+.kimi-batch-api-dot.is-settings {
+  background: var(--color-green);
+}
+
+.kimi-batch-api-dot.is-error {
+  background: var(--color-red);
+}
+
+.kimi-batch-footer-settings {
+  padding: 2px 4px;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-modal .kimi-batch-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 12px 0;
+}
+
+.kimi-batch-summary-row {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: var(--font-ui-small);
+}
+
+.kimi-batch-summary-label {
+  flex: 0 0 76px;
+  color: var(--text-muted);
+}
+
+.kimi-batch-summary-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.kimi-batch-callout {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--interactive-accent);
+  border-radius: var(--radius-s);
+  background: var(--background-secondary);
+}
+
+.kimi-batch-callout p {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-callout-warning {
+  border-left-color: var(--color-orange);
+}
+
+.kimi-batch-callout-error {
+  border-left-color: var(--color-red);
+}
+
+.kimi-batch-error {
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-radius: var(--radius-s);
+  background: rgba(var(--color-red-rgb), 0.1);
+  color: var(--color-red);
+  font-size: var(--font-ui-smaller);
+  overflow-wrap: anywhere;
+}
+
+.kimi-batch-references {
+  margin: 12px 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+}
+
+.kimi-batch-references summary {
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-medium);
+}
+
+.kimi-batch-reference-list {
+  max-height: 240px;
+  overflow: auto;
+  padding: 0 10px 8px;
+}
+
+.kimi-batch-reference-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 0;
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-reference-icon {
+  display: inline-flex;
+  color: var(--text-faint);
+}
+
+.kimi-batch-reference-icon svg {
+  width: 13px;
+  height: 13px;
+}
+
+.kimi-batch-reference-path {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kimi-batch-reference-meta {
+  color: var(--text-faint);
+}
+
+.kimi-batch-reference-warnings {
+  padding: 8px 10px 10px;
+  border-top: 1px solid var(--background-modifier-border);
+  color: var(--color-orange);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-issue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.kimi-batch-issue {
+  display: flex;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-s);
+  background: var(--background-secondary);
+}
+
+.kimi-batch-issue-icon {
+  display: inline-flex;
+  margin-top: 1px;
+}
+
+.kimi-batch-issue-error .kimi-batch-issue-icon {
+  color: var(--color-red);
+}
+
+.kimi-batch-issue-warning .kimi-batch-issue-icon {
+  color: var(--color-orange);
+}
+
+.kimi-batch-issue-body {
+  min-width: 0;
+}
+
+.kimi-batch-issue-path {
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-medium);
+  overflow-wrap: anywhere;
+}
+
+.kimi-batch-issue-message {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  overflow-wrap: anywhere;
+}
+
+.kimi-batch-progress-status {
+  margin: 8px 0 14px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.kimi-batch-progress-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.kimi-batch-progress-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-faint);
+}
+
+.kimi-batch-progress-step.is-active {
+  color: var(--text-normal);
+}
+
+.kimi-batch-progress-step.is-complete {
+  color: var(--text-muted);
+}
+
+.kimi-batch-progress-icon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+}
+
+.kimi-batch-progress-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.kimi-batch-progress-step.is-active .kimi-batch-progress-icon {
+  animation: kimi-batch-spin 1s linear infinite;
+}
+
+.kimi-batch-logs-modal {
+  width: min(720px, 88vw);
+}
+
+.kimi-batch-log-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.kimi-batch-log-controls input {
+  flex: 1 1 auto;
+}
+
+.kimi-batch-log-list {
+  max-height: 420px;
+  overflow: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+}
+
+.kimi-batch-log-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-log-row:last-child {
+  border-bottom: none;
+}
+
+.kimi-batch-log-icon {
+  display: inline-flex;
+  margin-top: 1px;
+}
+
+.kimi-batch-log-error .kimi-batch-log-icon,
+.kimi-batch-log-error .kimi-batch-log-level {
+  color: var(--color-red);
+}
+
+.kimi-batch-log-warn .kimi-batch-log-icon,
+.kimi-batch-log-warn .kimi-batch-log-level {
+  color: var(--color-orange);
+}
+
+.kimi-batch-log-time {
+  flex: 0 0 auto;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.kimi-batch-log-level {
+  flex: 0 0 42px;
+  color: var(--text-muted);
+  font-weight: var(--font-semibold);
+}
+
+.kimi-batch-log-message {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.kimi-batch-settings-footer {
+  margin-top: 18px;
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+}
+
+.kimi-batch-input-invalid {
+  border-color: var(--text-error) !important;
+  box-shadow: 0 0 0 1px var(--text-error);
+}
+
+.kimi-batch-reference-sensitive {
+  padding: 0 5px;
+  border-radius: 4px;
+  background: var(--background-modifier-error);
+  color: var(--text-error);
+  font-size: var(--font-ui-smaller);
+  font-weight: var(--font-semibold);
+}
+
+@keyframes kimi-batch-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 340px) {
+  .kimi-batch-stage-segment {
+    font-size: 0;
+  }
+
+  .kimi-batch-detail-label {
+    flex-basis: 58px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kimi-batch-progress-step.is-active .kimi-batch-progress-icon {
+    animation: none;
+  }
+}

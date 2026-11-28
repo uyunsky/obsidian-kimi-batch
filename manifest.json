@@ -1,0 +1,10 @@
+{
+  "id": "kimi-batch",
+  "name": "Kimi Batch",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Submit notes to the Kimi Batch API and automatically fill results.",
+  "author": "uyunsky",
+  "authorUrl": "https://github.com/uyunsky",
+  "isDesktopOnly": true
+}
